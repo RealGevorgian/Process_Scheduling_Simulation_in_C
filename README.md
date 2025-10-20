@@ -42,6 +42,7 @@ Process_Scheduling_Simulation_in_C/
 │   ├── fcfs_screenshot.png    # FCFS algorithm output
 │   ├── sjf_screenshot.png     # SJF algorithm output
 │
+├── .gitignore                 # Ignore unnecessary files (e.g., binaries, temp files)
 └── README.md                  # Project documentation
 ```
 
