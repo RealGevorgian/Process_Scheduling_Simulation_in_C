@@ -139,7 +139,7 @@ Average Response Time -> 7.75
 
 ---
 
-##Screenshots
+## Screenshots
 
 You can find all visual outputs in the [`/screenshots`](./screenshots) directory:
 
